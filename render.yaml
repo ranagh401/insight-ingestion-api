@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: insight-ingestion-api
+    runtime: docker
+    plan: free
+    envVars:
+      - key: DB_CONNECTION_STRING
+        sync: false  # You'll set this manually in the Render dashboard

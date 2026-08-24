@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pyodbc
+pandas
+openpyxl
+python-multipart
